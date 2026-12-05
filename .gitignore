@@ -1,0 +1,20 @@
+# 运行时数据与本地生成文件
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/backups/
+data/*.log
+data/mail.log
+
+# 项目专用 PHP 配置（由 start.ps1 自动生成）
+php.ini
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

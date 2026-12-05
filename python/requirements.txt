@@ -1,0 +1,4 @@
+# IKMPayShop Python 运营工具集
+#
+# 全部脚本仅使用 Python 标准库，无需安装任何第三方依赖。
+# 如需在虚拟环境中运行，可执行：pip install -r requirements.txt
