@@ -560,3 +560,13 @@ A：`action=card&card_code=xxx` 返回 `call_count`、`activate_calls` 和最近
 **Q：想换成 MySQL？**
 
 A：修改 `app/Database.php` 的 DSN 与 `schema/schema.sql` 的字段类型即可，业务层均通过 PDO 预处理访问。
+
+---
+
+## 十二、许可证
+
+本项目采用 [MIT License](LICENSE) 开源，可自由商用、修改、二次分发，保留版权声明即可。
+
+```
+Copyright (c) 2026 zhanghaoxuan
+```
